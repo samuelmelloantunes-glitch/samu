@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Interativo - Acender a Lâmpada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f4f4f9;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        button:first-of-type {
+            background-color: #4CAF50; /* Verde para ligar */
+        }
+        button:first-of-type:hover {
+            background-color: #45a049;
+        }
+        button:last-of-type {
+            background-color: #f44336; /* Vermelho para desligar */
+        }
+        button:last-of-type:hover {
+            background-color: #d32f2f;
+        }
+        img {
+            margin-top: 30px;
+            width: 250px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Controle da Lâmpada</h1>
+
+    <!-- Espaço para a imagem/sprite da lâmpada -->
+    <div>
+        <img id="minhaImagem" src="apagada.gif" alt="lampada">
+    </div>
+
+    <!-- Botões para acionar a ação -->
+    <button onclick="ligar()">Ligar Luz</button>
+    <button onclick="desligar()">Apagar Luz</button>
+
+    <!-- Onde o JavaScript vai morar -->
+    <script>
+        // Função para ligar a lâmpada
+        function ligar() {
+            // Busca o elemento pela ID e muda o atributo src
+            document.getElementById('minhaImagem').src = 'acessa.gif';
+        }
+
+        // Função para desligar a lâmpada
+        function desligar() {
+            // Busca o elemento pela ID e muda o atributo src
+            document.getElementById('minhaImagem').src = 'apagada.gif';
+        }
+    </script>
+
+</body>
+</html>
